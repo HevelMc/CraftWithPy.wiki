@@ -6,8 +6,8 @@ Here you will learn how to simply install and use the plugin on your server.
 
 ## Pages
 **Getting started:**
-+ Install the plugin on your server
-+ Make your first script : Hello World
++ [Install the plugin on your server](https://github.com/HevelMc/CraftWithPy/wiki/Install-the-plugin-on-your-server)
++ [Make your first script : Hello World](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-script)
 
 **Understanding the plugin:**
 + Create a simple command
