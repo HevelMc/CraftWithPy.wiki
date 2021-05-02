@@ -1,3 +1,6 @@
+### _Welcome_
++ [Home Page](https://github.com/HevelMc/CraftWithPy/wiki/)
+
 ### _Getting started_
 + [Install the plugin on your server](https://github.com/HevelMc/CraftWithPy/wiki/Install-the-plugin-on-your-server)
 + [Make your first script : Hello World](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-script)
