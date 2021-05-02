@@ -1,0 +1,12 @@
+### _Getting started_
++ [Install the plugin on your server](https://github.com/HevelMc/CraftWithPy/wiki/Install-the-plugin-on-your-server)
++ [Make your first script : Hello World](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-script)
+
+### _Understanding the plugin_
++ Create a simple command
++ Register to a simple event
++ Use any Spigot API method you want
+
+### _Advanced level_
++ Create a GUI
++ Further information
