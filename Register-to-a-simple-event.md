@@ -4,7 +4,7 @@
 Tired of the boring yellow "user joined the game" message? Let's personalize it!
 In this tutorial, we are going to edit the join and leave messages with colors and more.
 
-# The code
+### The code
 ```python
 # -*- coding: iso-8859-1 -*-
 from core import register_event
@@ -21,10 +21,10 @@ class login_messages:
         event.setQuitMessage("§8[§4-§8] §c" + str(event.getPlayer().getName()) + " §7left the server !")
 ```
 
-# Output
+### Output
 ![](https://i.imgur.com/OiNxsFl.png)
 
-# Explanations
+### Explanations
 * **Line 2** is the import for the `register_event` function
 * **Line 6** is the event registration : The first argument is the event name *(see [Spigot Docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/Event.html) for the list of events)*. The second argument is the function to call when the event is triggered. 
 * **Line 7**: Here we call the `event.setJoinMessage()` function to replace the original message.
