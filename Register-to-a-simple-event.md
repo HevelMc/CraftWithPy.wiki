@@ -26,4 +26,6 @@ class login_messages:
 
 # Explanations
 * **Line 2** is the import for the `register_event` function
-* **Line 6** is the event registration : The first argument is the event name *(see [Spigot Docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/Event.html) for the list of events)*. The second argument is the function to call when the event is triggered.
+* **Line 6** is the event registration : The first argument is the event name *(see [Spigot Docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/Event.html) for the list of events)*. The second argument is the function to call when the event is triggered. 
+* **Line 7**: Here we call the `event.setJoinMessage()` function to replace the original message.
+You should now be familiar with the rest of the code. 
