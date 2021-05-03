@@ -6,7 +6,7 @@
 + [Make your first script : Hello World](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-script)
 
 ### _Understanding the plugin_
-+ Create a simple command
++ [Create a simple command](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-simple-command)
 + Register to a simple event
 + Use any Spigot API method you want
 
