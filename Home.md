@@ -11,7 +11,7 @@ Here you will learn how to simply install and use the plugin on your server.
 
 **Understanding the plugin:**
 + [Create a simple command](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-simple-command)
-+ Register to a simple event
++ [Register to a simple event](https://github.com/HevelMc/CraftWithPy/wiki/Register-to-a-simple-event)
 + Use any Spigot API method you want
 
 **Advanced level:**
