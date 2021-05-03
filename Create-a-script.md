@@ -34,4 +34,4 @@ For the list of functions, you can visit [their documentation](https://hub.spigo
 * **Line 9** is exactly the same as line 6, with a different message
 
 ### Next chapters
-In the next pages you will see the other functions of the plugin: "on_command" and "on_event".
+In the next pages you will see [how to create a command](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-simple-command) and [how to register to an event](https://github.com/HevelMc/CraftWithPy/wiki/Register-to-a-simple-event) in the plugin.
