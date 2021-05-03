@@ -7,7 +7,7 @@
 
 ### _Understanding the plugin_
 + [Create a simple command](https://github.com/HevelMc/CraftWithPy/wiki/Create-a-simple-command)
-+ Register to a simple event
++ [Register to a simple event](https://github.com/HevelMc/CraftWithPy/wiki/Register-to-a-simple-event)
 + Use any Spigot API method you want
 
 ### _Advanced level_
